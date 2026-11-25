@@ -22,10 +22,6 @@ export const apiFetch = async (
     if (response.status === 401 && !skipAuthCheck) {
         window.dispatchEvent(new Event('auth:unauthorized'));
     }
-
-    if (response.status === 401 && !skipAuthCheck) {
-        window.dispatchEvent(new Event('auth:unauthorized'));
-    }
-
+    
     return response; // Zwrócenie obiektu Response z żądania fetch
 };

@@ -16,7 +16,6 @@ export const csrfProtection = (
 
         const origin = req.headers.origin;
 
-        // Sprawdzamy, czy żądanie pochodzi z zaufanego źródła.
         if (!origin || origin !== allowedOrigin) {
             res.status(403).json({
                 message: 'CSRF validation failed',
