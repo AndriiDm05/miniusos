@@ -12,7 +12,7 @@ import {
     logoutUser,
 } from '../services/auth.service';
 
-import type { AuthenticatedUser } from '../types/types';
+import type { AuthenticatedUser } from '../types/user.types';
 
 // Interfejs reprezentujący uwierzytelnionego użytkownika w kontekście aplikacji
 interface AuthContextType {

@@ -22,7 +22,7 @@
     border: none;
     background: transparent;
     color: var(--color-primary);
-    font-size: 24px;
+    font-size: var(--font-size-xl);
 }
 
 /* Style responsywne dla urządzeń mobilnych */

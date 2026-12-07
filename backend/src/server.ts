@@ -9,6 +9,8 @@ import { csrfProtection } from './middleware/csrf.middleware'; // Import middlew
 
 import { authRouter } from './modules/auth/auth.routes.js';
 
+import { academicRouter } from './modules/academic/academic.routes'; // Import routera dla modułu akademickiego, obsługującego żądania związane z danymi akademickimi
+
 dotenv.config(); // Wczytanie zmiennych środowiskowych z pliku .env
 
 const app = express(); // Tworzenie instancji aplikacji express
@@ -68,6 +70,9 @@ app.get('/api/health/db', async (_req, res) => {
 
 // Rejestracja routera dla modułu autoryzacji pod ścieżką /api/auth
 app.use('/api/auth', authRouter);
+
+// Rejestracja routera dla modułu akademickiego pod ścieżką /api/academic
+app.use('/api/academic', academicRouter);
 
 // Uruchomienie serwera na określonym porcie
 app.listen(PORT, () => {

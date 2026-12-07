@@ -4,7 +4,7 @@
     min-height: 100%;
     padding: var(--spacing-6);
     background-color: var(--color-primary);
-    color: #fff;
+    color: var(--color-surface);
 }
 
 /* Style marki */
@@ -23,10 +23,17 @@
 
 /* Style odnośników */
 .link {
-    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+    padding: var(--spacing-3) 14px;
     border-radius: var(--radius-md);
     color: #dce7f5;
     font-size: var(--font-size-sm);
+}
+
+.link svg {
+    flex-shrink: 0;
 }
 
 .link:hover {
@@ -35,6 +42,11 @@
 
 .active {
     background-color: var(--color-accent);
-    color: #fff;
+    color: var(--color-surface);
     font-weight: 600;
+}
+
+.logoutButton {
+    margin-top: var(--spacing-8);
+    background-color: rgb(255 255 255 / 10%);
 }

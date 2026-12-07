@@ -1,13 +1,13 @@
 /* Zmienne */
 :root {
     /* Kolory */
-    --color-primary: #142b4a;
-    --color-primary-hover: #203e63;
+    --color-primary: #142b4a; 
+    --color-secondary: #2563eb; 
     --color-accent: #477fe8;
     --color-accent-hover: #3469cc;
 
     --color-background: #f5f7fb;
-    --color-surface: #ffffff;
+    --color-surface: #fff;
     --color-border: #dce4ef;
 
     --color-text: #142b4a;
@@ -16,6 +16,12 @@
     --color-success: #16a34a;
     --color-warning: #d97706;
     --color-error: #dc2626;
+
+    /*Kolory z przezroczystością*/
+    --color-dark-xs: rgba(128, 128, 128, 0.08);
+    --color-dark-sm: rgba(128, 128, 128, 0.15);
+    --color-dark-md: rgba(128, 128, 128, 0.2);
+    --color-dark-lg: rgba(128, 128, 128, 0.3);
 
     /* Typografia */
     --font-family: Inter, Arial, sans-serif;
@@ -37,7 +43,6 @@
     --spacing-8: 32px;
 
     /* Promień zaokrąglenia */
-    --radius-sm: 6px;
     --radius-md: 10px;
     --radius-lg: 16px;
 

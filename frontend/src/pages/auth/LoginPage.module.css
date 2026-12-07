@@ -45,6 +45,11 @@
     gap: var(--spacing-5);
 }
 
+/* Ukrycie domyślnej ikony wyświetlania hasła w Microsoft Edge */
+input[type="password"]::-ms-reveal {
+    display: none;
+}
+
 .notice {
     margin: 0;
     padding: var(--spacing-3);

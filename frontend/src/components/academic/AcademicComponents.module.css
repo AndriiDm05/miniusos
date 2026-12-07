@@ -1,0 +1,188 @@
+/* Filtry */
+
+.filter {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.filter select {
+    min-width: 200px;
+    padding: 10px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: var(--spacing-2);
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.filter select:focus {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 2px;
+}
+
+/* Status ocen */
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px var(--spacing-3);
+    border-radius: var(--spacing-5);
+    font-size: var(--font-size-xs);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.passed {
+    background-color: #dcfce7;
+    color: var(--color-success);
+}
+
+.inProgress {
+    background-color: #dbeafe;
+    color: var(--color-primary);
+}
+
+.retake {
+    background-color: #fef3c7;
+    color: var(--color-warning);
+}
+
+.failed {
+    background-color: #fee2e2;
+    color: var(--color-error);
+}
+
+/* Loading, error ta empty stany */
+
+.state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-3);
+    min-height: 180px;
+    padding: var(--spacing-6);
+    text-align: center;
+}
+
+.state p {
+    margin: 0;
+    font-size: var(--font-size-sm);
+}
+
+.state small {
+    opacity: 0.7;
+}
+
+.spinner {
+    color: var(--color-secondary);
+    animation: spin 1s linear infinite;
+}
+
+.errorIcon {
+    color: var(--color-error);
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: var(--spacing-2);
+    background-color: var(--color-secondary);
+    color: var(--color-surface);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: var(--color-accent-hover);
+}
+
+.button:focus-visible {
+    outline: 2px solid var(--color-secondary);
+    outline-offset: 3px;
+}
+
+/* Tablica ocen */
+
+.tableWrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-dark-md);
+    border-radius: var(--spacing-3);
+}
+
+.table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.table th,
+.table td {
+    padding: var(--spacing-4);
+    border-bottom: 1px solid var(--color-dark-sm);
+}
+
+.table th {
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    background-color: rgba(128, 128, 128, 0.06);
+}
+
+.table td {
+    font-size: var(--font-size-sm);
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(128, 128, 128, 0.04);
+}
+
+.courseName {
+    font-weight: 500;
+}
+
+.courseCode {
+    display: block;
+    margin-top: 4px;
+    font-size: var(--font-size-xs);
+    opacity: 0.65;
+}
+
+@media (max-width: 768px) {
+    .filter select {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .table th,
+    .table td {
+        padding: var(--spacing-3);
+    }
+
+    .state {
+        padding: var(--spacing-4);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .spinner {
+        animation: none;
+    }
+}

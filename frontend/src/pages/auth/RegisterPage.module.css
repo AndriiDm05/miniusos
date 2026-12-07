@@ -67,7 +67,7 @@
 .activeRole {
     padding: var(--spacing-3);
     border: 1px solid var(--color-border);
-    border-radius: 8px;
+    border-radius: var(--spacing-2);
     font: inherit;
     cursor: pointer;
 }
@@ -80,7 +80,7 @@
 .activeRole {
     border-color: var(--color-accent);
     background-color: var(--color-accent);
-    color: white;
+    color: var(--color-surface);
     font-weight: 600;
 }
 
@@ -90,7 +90,7 @@
 
 .notice {
     padding: var(--spacing-3);
-    border-radius: 8px;
+    border-radius: var(--spacing-2);
     background-color: #eff6ff;
     color: var(--color-primary);
     font-size: var(--font-size-sm);
@@ -137,7 +137,7 @@
     }
 
     .registerCard h1 {
-        font-size: 24px;
+        font-size: var(--font-size-xl);
     }
 
     .successIcon {

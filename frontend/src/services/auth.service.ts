@@ -1,5 +1,5 @@
 // Ten plik definiuje interfejsy i funkcje związane z rejestracją i logowaniem użytkownika w aplikacji frontendowej.
-import type { AuthenticatedUser } from '../types/types';
+import type { AuthenticatedUser } from '../types/user.types';
 import type {
     RegisterRequest,
     RegisterResponse,

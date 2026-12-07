@@ -74,7 +74,7 @@
 .passwordToggle {
     position: absolute;
     top: 70%;
-    right: 12px;
+    right: var(--spacing-3);
     transform: translateY(-50%);
 
     display: flex;

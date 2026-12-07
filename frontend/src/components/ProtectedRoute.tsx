@@ -1,6 +1,6 @@
 import { Navigate, Outlet } from 'react-router';
 import { useAuth } from '../hooks/useAuth';
-import type { UserRoleUppercase } from '../types/types';
+import type { UserRoleUppercase } from '../types/user.types';
 import { useTranslation } from 'react-i18next';
 
 interface ProtectedRouteProps {

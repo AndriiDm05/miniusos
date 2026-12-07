@@ -8,7 +8,7 @@ import { useAuth } from '../../../hooks/useAuth';
 
 import styles from './AppLayout.module.css';
 
-import type { UserRole } from '../../../types/types';
+import type { UserRole } from '../../../types/user.types';
 
 interface AppLayoutProps {
     userRole: UserRole;

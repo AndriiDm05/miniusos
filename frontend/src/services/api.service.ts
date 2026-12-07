@@ -1,3 +1,4 @@
+// plik do obsługi żądań API, w tym obsługi ciasteczek i sprawdzania autoryzacji
 
 const API_URL = import.meta.env.VITE_API_URL; // Stała przechowująca adres URL API, pobierany z zmiennych środowiskowych lub ustawiany na domyślny localhost
 

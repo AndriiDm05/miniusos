@@ -1,4 +1,4 @@
-import type { UserRoleUppercase, AuthenticatedUser } from '../types/types';
+import type { UserRoleUppercase, AuthenticatedUser } from '../types/user.types';
 
 // Interfejs reprezentujący dane wejściowe dla rejestracji użytkownika
 export interface RegisterRequest {

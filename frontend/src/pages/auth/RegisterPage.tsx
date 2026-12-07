@@ -9,7 +9,7 @@ import { Input } from '../../components/ui/Input/Input';
 import { Button } from '../../components/ui/Button/Button';
 import { LanguageSwitcher } from '../../components/LanguageSwitcher/LanguageSwitcher';
 
-import type { UserRole } from '../../types/types';
+import type { UserRole } from '../../types/user.types';
 
 import styles from './RegisterPage.module.css';
 

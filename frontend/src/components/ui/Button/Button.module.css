@@ -6,7 +6,7 @@
     gap: var(--spacing-2);
 
     min-height: 44px;
-    padding: 10px 20px;
+    padding: 10px var(--spacing-5);
 
     border: 1px solid transparent;
     border-radius: var(--radius-md);
@@ -23,7 +23,7 @@
 
 .primary {
     background-color: var(--color-accent);
-    color: #fff;
+    color: var(--color-surface);
 }
 
 .primary:hover:not(:disabled) {
@@ -42,7 +42,7 @@
 
 .danger {
     background-color: var(--color-error);
-    color: #fff;
+    color: var(--color-surface);
 }
 
 .danger:hover:not(:disabled) {
