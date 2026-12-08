@@ -57,7 +57,6 @@ Głównym celem projektu było stworzenie kompletnej aplikacji internetowej wyko
 | Wielojęzyczność           | i18next, react-i18next          |
 | Ikony                     | Lucide React                    |
 | Narzędzia programistyczne | Vite, npm, Git                  |
-| Projektowanie interfejsu  | Figma                           |
 | Zarządzanie bazą danych   | pgAdmin 4                       |
 | Testowanie                | Node.js Test Runner, PowerShell |
 
